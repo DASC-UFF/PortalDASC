@@ -1,0 +1,21 @@
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: d5c275d6b2140fcb59bc3f58b8dd5350f5b19df6 # v8.24.2
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: cef0300fd0fc4d2a87a85fa2093c6b283ea36f4b # v5.0.0
+    hooks:
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: ['--maxkb=5120']
+      - id: check-merge-conflict
+      - id: check-yaml
+        args: ['--allow-multiple-documents']
+      - id: check-toml
+      - id: check-case-conflict
+      - id: check-json
+        exclude: '(^|/)(\.vscode/.*|tsconfig(\.[^/]+)?|jsconfig|devcontainer)\.json$'
+      - id: no-commit-to-branch
+        args: ["--branch", "main", "--branch", "master"]
