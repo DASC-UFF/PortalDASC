@@ -50,3 +50,4 @@ Nunca envie o arquivo `.env` nem senhas para o repositório.
 ## Integrantes:
 
 - Wenesley Azevedo **(`QA`)**
+- Ester Rodrigues — Front-end
