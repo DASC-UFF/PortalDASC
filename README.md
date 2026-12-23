@@ -46,3 +46,7 @@ Nunca envie o arquivo `.env` nem senhas para o repositório.
 - **`Unsupported engine`:** seu Node não é o 26. Confira com `node -v`.
 - **`copie o .env.example para .env`:** falta criar o arquivo `.env`.
 - **Porta 5432 em uso:** há outro PostgreSQL ligado na sua máquina. Pare esse serviço e tente de novo.
+
+## Integrantes:
+
+- Wenesley Azevedo **(`QA`)**
